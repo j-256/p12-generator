@@ -22,11 +22,11 @@
   "license": "Apache-2.0",
   "description": "A static website which generates p12 files in the browser for code upload to Salesforce B2C Commerce Staging instances.",
   "devDependencies": {
-    "playwright": "^1.66.0",
-    "webpack": "^5.113.0",
+    "playwright": "^1.66.1",
+    "webpack": "^5.114.2",
     "webpack-cli": "^7.3.3",
     "webpack-dev-server": "^6.4.1",
-    "wrangler": "4.173.1"
+    "wrangler": "4.177.0"
   },
   "dependencies": {
     "fflate": "^0.8.4",
