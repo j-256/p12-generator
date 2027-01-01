@@ -23,8 +23,8 @@
   "description": "A static website which generates p12 files in the browser for code upload to Salesforce B2C Commerce Staging instances.",
   "devDependencies": {
     "playwright": "^1.66.1",
-    "webpack": "^5.114.2",
-    "webpack-cli": "^7.3.3",
+    "webpack": "^5.114.5",
+    "webpack-cli": "^8.0.0",
     "webpack-dev-server": "^6.4.1",
     "wrangler": "4.177.0"
   },
